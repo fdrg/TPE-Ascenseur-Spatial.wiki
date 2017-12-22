@@ -13,8 +13,7 @@ Welcome to the TPE-Ascenseur-Spatial wiki!
 7. Conclusions et réflexions
 Forces, distances
 
-8. Histoire de l'ascenseur spatial
-
-9. Missions NASA et ESA
-10. Aspects économiques et légaux
+A1. Histoire de l'ascenseur spatial
+A2. Missions NASA et ESA
+A3. Aspects économiques et légaux
 
