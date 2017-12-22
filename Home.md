@@ -2,9 +2,8 @@ Welcome to the TPE-Ascenseur-Spatial wiki!
 
 
 ## TOC
-
-1. Le concept de l'ascenseur spatial
-2. [Distances](distances)
+1. [Introduction](distances)
+2. L'idée de l'ascenseur spatial
 3. La loi de la gravitation
 4. Le movement orbital et vitesse orbitale
 5. [Le cable](cable)   
