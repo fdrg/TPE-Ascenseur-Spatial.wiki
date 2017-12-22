@@ -10,10 +10,8 @@ Welcome to the TPE-Ascenseur-Spatial wiki!
 5. Le cable 
 6. Quel matériaux pour le cable
 7. [Conclusions et réflexions](Conclusions-et-reflexions)   
-Forces, distances
 
-A1. Histoire de l'ascenseur spatial   
-A2. Missions NASA et ESA   
-A3. Aspects économiques et légaux    
+A1. [Histoire de l'ascenseur spatial] (Histoire)  
+A2. [Projets et Missions NASA et ESA] (Projets-Missions)  
+A3. [Aspects économiques et légaux]  (Aspects économiques et légaux)  
 A4. [Documentation](Documentation-et-liens)  
-
