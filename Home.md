@@ -4,26 +4,17 @@ Welcome to the TPE-Ascenseur-Spatial wiki!
 ## TOC
 
 1. Le concept de l'ascenseur spatial
-2. Distances
+2. [Distances](distances)
 3. La loi de la gravitation
+4. Le movement orbital et vitesse orbitale
+5. Le cable 
+6. Quel matériaux pour le cable
 
-Le movement orbital et vitesse orbitale
-
-Le cable 
-
-Quel matériaux pour le cable
-
-Conclusions et réflexions
+7. Conclusions et réflexions
 Forces, distances
 
-Histoire de l'ascenseur spatial
+8. Histoire de l'ascenseur spatial
 
-Missions NASA et ESA
-Aspects économiques et légaux
-
-1. a
-1. b
-
-* a
-* b
+9. Missions NASA et ESA
+10. Aspects économiques et légaux
 
