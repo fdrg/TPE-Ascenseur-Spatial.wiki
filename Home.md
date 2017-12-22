@@ -21,3 +21,9 @@ Histoire de l'ascenseur spatial
 Missions NASA et ESA
 Aspects économiques et légaux
 
+1. a
+1. b
+
+* a
+* b
+
