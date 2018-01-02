@@ -6,7 +6,7 @@ On peut trouver pour commencer les orbites dites géocentriques, qui sont class�
 * **L'orbite géosynchrone** est une orbite où la période est égale à un jour sidéral. Elle est à une altitude aux alentours de 35 789km.   
 * **L'orbite terrestre haute** est l'orbite qui a une altitude supérieure à 35 789km.   
 
-Elles peuvent être aussi classées en fonction de leur excentricité orbitale:
+Les orbites peuvent être aussi classées en fonction de leur excentricité orbitale:
 Les **orbites fermées**, qui sont périodiques, ou les **orbites ouvertes**, qui sont des orbites d'échappement.
 
 L'orbite géostationnaire est une orbite géosynchrone qui a une inclinaison et une excentricité nulle. Il s'agit d'une orbite circulaire et donc fermée située dans le plan de l'équateur.   
