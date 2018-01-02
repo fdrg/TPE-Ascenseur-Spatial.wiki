@@ -2,8 +2,14 @@
 
 
 Nous allons faire deux supositions:    
-1. Les satellites vont décrire un mouvement circulaire uniforme.   
-2. L'attraction gravitationnelle à la terre d'un satellite ne dépend que de deux forces: la force de la gravité et la force centrifuge.     
+1. Les satellites décrivent un mouvement circulaire uniforme.   
+L'orbite circulaire est un cas particulier d'orbite fermée, qui sont en général des ellipses. 
+
+2. Ce mouvement est du à l'équilibre de deux forces: l'attraction gravitationnelle et la force centrifuge.    
+     
+
 
 La Terre exerce une attraction sur les satellites qui diminue en relation inverse du carré de la distance qui les sépare.     
-F=G.M.m/r^2
+F=G.M.m/r^2   
+<img src="/cgi-bin/mimetex.cgi?
+    x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}">
