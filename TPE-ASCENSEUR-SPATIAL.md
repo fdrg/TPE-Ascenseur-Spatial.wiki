@@ -1,6 +1,4 @@
 Welcome to the TPE-Ascenseur-Spatial wiki!
-
-
 ## TOC
 1. [Introduction](distances)
 2. L'idée de l'ascenseur spatial
