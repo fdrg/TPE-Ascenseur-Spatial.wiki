@@ -11,5 +11,4 @@ L'orbite circulaire est un cas particulier d'orbite fermée, qui sont en génér
 
 La Terre exerce une attraction sur les satellites qui diminue en relation inverse du carré de la distance qui les sépare.     
 F=G.M.m/r^2   
-<img src="/cgi-bin/mimetex.cgi?
-    x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}">
+<img src="/cgi-bin/mimetex.cgi?x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}">
