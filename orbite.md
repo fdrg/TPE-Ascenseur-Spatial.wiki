@@ -9,4 +9,4 @@ On peut trouver pour commencer les orbites dites géocentriques, qui sont class�
 Elles peuvent être aussi classées en fonction de leur excentricité orbitale:
 Les **orbites fermées**, ou les **orbites ouvertes**, qui sont des orbites d'échappement.
 
-L'orbite géostationnaire est une orbite géosynchrone qui a une inclinaison et une excentricité nulle. Cast une orbite circulaire et donc fermées située dans le plan de l'équateur. Un corps se trouvant sur cette orbite possède une période de révolution égale à la période de rotation de la Terre sur elle même. Une dernière caractéristique de cette orbite est que la force de la gravité et celle de la force centrifuge se compensent à sa hauteur.
+L'orbite géostationnaire est une orbite géosynchrone qui a une inclinaison et une excentricité nulle. Il s'agit une orbite circulaire et donc fermée située dans le plan de l'équateur. Un corps se trouvant sur cette orbite possède une période de révolution égale à la période de rotation de la Terre sur elle même. Une dernière caractéristique de cette orbite est que la force de la gravité et celle de la force centrifuge se compensent à sa hauteur.
