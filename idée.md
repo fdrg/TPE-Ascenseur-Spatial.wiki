@@ -2,7 +2,7 @@
 
 
 Nous allons faire deux supositions:    
-1. Les satellites décrivent un mouvement circulaire uniforme.   
+1. Les satellites décrivent un mouvement circulaire uniforme autour de l'équateur.   
 L'orbite circulaire est un cas particulier d'orbite fermée, qui sont en général des ellipses. 
 
 2. Ce mouvement est du à l'équilibre de deux forces: l'attraction gravitationnelle et la force centrifuge.    
