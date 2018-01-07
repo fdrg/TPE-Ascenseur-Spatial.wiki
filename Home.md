@@ -6,10 +6,5 @@ Bienvenue sur le Wiki du TPE de l'ascenseur spatial
 [4. Quels matériaux pour le cable](4.-Matériaux)     
 [5. Le système](5.-Système)  
 [6. Conclusions](6.-Conclusions)   
-[7. Réflexions](7.-Réflexions)   
-   
-
-A1. [Histoire de l'ascenseur spatial](Histoire)  
-A2. [Projets et Missions NASA et ESA](Projets-Missions)  
-A3. [Aspects économiques et légaux](Aspects-economiques-et-legaux)  
-A4. [Documentation](Documentation-et-liens)  
+[7. Réflexions](7.-Réflexions)     
+[8. Documentation](Documentation-et-liens)  
