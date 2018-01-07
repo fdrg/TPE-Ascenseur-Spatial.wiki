@@ -8,3 +8,5 @@ Bienvenue sur le Wiki du TPE de l'ascenseur spatial
 [6. Conclusions](6.-Conclusions)   
 [7. Réflexions](7.-Réflexions)     
 [8. Documentation et liens](Documentation-et-liens)  
+
+## L´équipe TPE   
