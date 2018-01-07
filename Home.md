@@ -4,7 +4,7 @@ Welcome to the TPE-Ascenseur-Spatial wiki!
 [2. Fonctionnement](2.-Fonctionnement)   
 [3. Le cable](3.-Le-Cable)   
 [4. Quels matériaux pour le cable](4.-Matériaux)     
-5. [Le système](système)  
+[5. Le système](5.-Système)  
 [6. Conclusions](6.-Conclusions)   
 [7. Réflexions](7.-Réflexions)   
    
