@@ -1,12 +1,13 @@
 Welcome to the TPE-Ascenseur-Spatial wiki!
 ## TOC
-1. [Introduction](distances)
-2. [L'idée de l'ascenseur spatial](idée)
-3. La loi de la gravitation
-4. [Le mouvement orbital et vitesse orbitale](orbite)
-5. [Le cable](cable)   
-6. [Quels matériaux pour le cable](matériaux)   
-7. [Conclusions et réflexions](Conclusions-et-reflexions)   
+1. [Introduction et histoire](Introduction_Histoire)
+2. [L'idée de l'ascenseur spatial](Ascenseur-Spatial)
+3. [Le cable](cable)   
+4. [Quels matériaux pour le cable](matériaux)  
+5. [Le système](système) 
+6. [Conclusions](Conclusions)
+7. [Réflexions](Réflexions)
+   
 
 A1. [Histoire de l'ascenseur spatial](Histoire)  
 A2. [Projets et Missions NASA et ESA](Projets-Missions)  
