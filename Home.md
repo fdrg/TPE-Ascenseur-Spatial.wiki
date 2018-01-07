@@ -6,7 +6,10 @@ Bienvenue sur le Wiki du TPE de l'ascenseur spatial
 [4. Quels matériaux pour le cable](4.-Matériaux)     
 [5. Le système](5.-Système)  
 [6. Conclusions](6.-Conclusions)   
-[7. Réflexions](7.-Réflexions)     
-[8. Documentation et liens](Documentation-et-liens)  
+[7. Réflexions](7.-Réflexions)   
+### Annexes
+[A1. Supplément Mathématiques](Mathématiques)  
+[A2. Supplément Physique](Physique)  
+[A3. Documentation et liens](Documentation-et-liens)  
 
 ## L´équipe TPE   
