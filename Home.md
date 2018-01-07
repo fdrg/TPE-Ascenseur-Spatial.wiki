@@ -1,8 +1,8 @@
 Welcome to the TPE-Ascenseur-Spatial wiki!
 ## TOC
-[1. Introduction et histoire](Introduction_Histoire)
-[2. Comment marche un ascenseur spatial](Ascenseur-Spatial)
-3. [Le cable](cable)   
+[1. Introduction et histoire](Introduction_Histoire)   
+[2. Comment marche un ascenseur spatial](Ascenseur-Spatial)   
+[3. Le cable](cable)   
 4. [Quels matériaux pour le cable](matériaux)  
 5. [Le système](système) 
 6. [Conclusions](Conclusions)
