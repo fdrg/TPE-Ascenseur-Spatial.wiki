@@ -1,5 +1,5 @@
 Welcome to the TPE-Ascenseur-Spatial wiki!
-## TOC
+## Table des matières   
 [1. Introduction et histoire](1.-Introduction-et-histoire)   
 [2. Fonctionnement](2.-Fonctionnement)   
 [3. Le cable](3.-Le-Cable)   
