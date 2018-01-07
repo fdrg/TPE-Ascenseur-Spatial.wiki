@@ -3,7 +3,7 @@ Bienvenue sur le Wiki du TPE de l'ascenseur spatial
 [1. Introduction et histoire](1.-Introduction-et-histoire)   
 [2. Fonctionnement](2.-Fonctionnement)   
 [3. Le cable](3.-Le-Cable)   
-[4. Quels matériaux pour le cable](4.-Matériaux)     
+[4. Quels matériaux pour le cable?](4.-Matériaux)     
 [5. Le système](5.-Système)  
 [6. Conclusions](6.-Conclusions)   
 [7. Réflexions](7.-Réflexions)   
