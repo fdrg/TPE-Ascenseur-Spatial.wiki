@@ -14,6 +14,6 @@
 La page wikipedia du projet mercury décrit les différentes orbites de ces premières orbites autour de la Terre. les deux premières mission sont des paraboles, tandis que le reste sont des ellipses.
 
 ### Liens (trop?) techniques:
-[OrbitalPy python lib](http://pythonhosted.org/OrbitalPy/examples/defining_orbits/defining_orbits/)
+[OrbitalPy python lib](http://pythonhosted.org/OrbitalPy/examples/defining_orbits/defining_orbits/)   
 [Stress, Wikipedia] (https://en.wikipedia.org/wiki/Stress_(mechanics))   
 
