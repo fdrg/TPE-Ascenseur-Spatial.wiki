@@ -15,5 +15,5 @@ La page wikipedia du projet mercury décrit les différentes orbites de ces prem
 
 ### Liens (trop?) techniques:
 [OrbitalPy python lib](http://pythonhosted.org/OrbitalPy/examples/defining_orbits/defining_orbits/)   
-[Stress, Wikipedia] (https://en.wikipedia.org/wiki/Stress_(mechanics))   
+[Stress Wikipedia] (https://en.wikipedia.org/wiki/Stress_(mechanics))   
 
