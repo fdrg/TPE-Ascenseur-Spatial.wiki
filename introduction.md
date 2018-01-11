@@ -3,4 +3,5 @@ Dans son livre _Les Fontaines du Paradis_, Arthur C.Clarke introduit une idée r
 
 L'idée peut paraitre loufoque, mais la NASA organise un concours annuel depuis 2006 avec un prix d'un million de dollars pour l'équipe qui réussirait à créer le matériel le plus résistant pour la construction du câble. Il n'y a pas encore de vainqueur, mais la NASA a fait des progrès considérables.   
 
-On se demande alors si il serait possible de construire un ascenseur à l'espace avec les ressources et conditions actuelles. 
+On se demande alors si il serait possible de construire un ascenseur à l'espace avec les ressources et conditions actuelles.    
+Pour répondre à la question, on va d'abord étudier les forces et les lois qui interviennent dans l'espace, puis dans une deuxième partie on verra le fonctionnement, la structure et les matériaux possibles pour construire l'ascenseur.
