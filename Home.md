@@ -12,4 +12,3 @@ Bienvenue sur le Wiki du TPE de l'ascenseur spatial
 ### Annexes 
 [A1. Documentation et liens](A1.-Documentation-et-liens)  
 
-## L´équipe TPE   
