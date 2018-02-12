@@ -10,6 +10,5 @@ Bienvenue sur le Wiki du TPE de l'ascenseur spatial
 [8. Réflexions](8.-Réflexions)   
 ### Annexes 
 [A1. Documentation et liens](A1.-Documentation-et-liens)  
-
-[Aide markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)    
-[Introduction à matplotlib](https://matplotlib.org/users/pyplot_tutorial.html)    
+[A2. Aide markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)    
+[A3. Introduction à matplotlib](https://matplotlib.org/users/pyplot_tutorial.html)    
