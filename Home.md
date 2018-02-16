@@ -3,7 +3,7 @@ Bienvenue sur le Wiki du TPE de l'ascenseur spatial
 [1. Introduction et histoire](1.-Introduction-et-histoire)     
 [2. Mouvement Orbital](2.-Mouvement-orbital)   
 [3. Un ascenseur en équilibre](3.-Un-ascenseur-en-équilibre)   
-[4. Le cable en équations](4.-Le-Cable)   
+[4. Le cable en équations](4.-Le-Cable-en-équations)   
 [5. Quels matériaux pour le cable?](5.-Matériaux)     
 [6. Déploiement](6.-Déploiement)  
 [7. Conclusions](7.-Conclusions)   
