@@ -7,7 +7,7 @@ Bienvenue sur le Wiki du TPE de l'ascenseur spatial
 [5. Quels matériaux pour le cable](5.-Quels-matériaux-pour-le-cable?)     
 [6. Déploiement](6.-Déploiement)  
 [7. Conclusions](7.-Conclusions)   
-[8. Réflexions](8.-Réflexions)   
+[8. Synthèses Personnelles](8.Synthèses-Personnelles)   
 ### Annexes 
 [A1. Documentation et liens](A1.-Documentation-et-liens)  
 [A2. Aide markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)    
